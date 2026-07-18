@@ -1,0 +1,6 @@
+{
+  "name": "Astra OS",
+  "description": "The Ultimate Offline Productivity Operating System. Manage tasks, habits, timers, study sessions, notes, goals, and track your metrics locally in a gorgeous Liquid Glass interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
